@@ -33,31 +33,3 @@ Entity details can easily be referenced by clicking or hovering over them, and t
 #### Note: Any entity with a 'Latitude' and 'Longitude' will be drawn as a marker on the world map, with its primary field acting as the Label:
 
 [[https://github.com/AccentuSoft/Nexus_Client/blob/main/Repository_Images/02abfae83f674165a695f32f6d562dfc.png]]
-
-## Creating Entities
-Entities are defined in XML Files. The template used follows the format below:
-
-
-    <Name_Of_Entities_Group>
-
-        <Name_Of_Entity>
-
-            <Attributes>
-
-                Primary Field,Field 1,Field 2
-
-            </Attributes>
-
-            <Icon>
-
-                PathToSVG.svg
-
-            </Icon>
-
-        </Name_Of_Entity>
-
-    </Name_Of_Entities_Group>
-
-You can either re-define existing Entities (found in the XML Files under the 'Core' folder), or create new XML files in Modules to define custom Entities used by that Module.
-
-#### WARNING: DO NOT CHANGE AN ENTITY AFTER USING IT IN A PROJECT. DEFINE A NEW ONE INSTEAD.
