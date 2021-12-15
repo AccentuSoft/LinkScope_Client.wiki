@@ -1,5 +1,5 @@
 ## Introduction
-Modules are the intended way for users to extend the functionality of the software. Each module is a folder containing zero or more XML files with new entities to install (or existing entities to redefine), and zero or more Python files with new Resolutions to install.
+Modules are the intended way for users to extend the functionality of LinkScope. Each module is a folder containing zero or more XML files with new entities to install (or existing entities to redefine), and zero or more Python files with new Resolutions to install.
 
 ## Installing Modules
 ##### WARNING: INSTALLING MODULES FROM THIRD PARTIES IS DANGEROUS. ACCENTUSOFT IS NOT LIABLE FOR ANY DAMAGES CAUSED BY THE INSTALLATION, USE OF, OR HANDLING OF MODULES NOT CREATED BY ACCENTUSOFT.
