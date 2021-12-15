@@ -3,7 +3,7 @@
 - ``Nodes`` is most frequently used to refer to the representation of Entities on a Canvas, whereas the other terms refer to the JSON objects that hold the actual information about each Entity.
 Nodes will appear on the Canvas either as a result of a Resolution or when manually dragged in it from 'DockBar One'.
   
-- ``Canvas`` is the screen area that you are able to drag and manipulate entities on in ``Nexus``
+- ``Canvas`` is the screen area that you are able to drag and manipulate entities on in ``LinkScope``
   
 - ``Primary Field`` or ``Primary Key``: The first non-standard attribute belonging to each entity type. This is the first field in the Attributes section in the XML file where the entity is defined. For example, a ``Person`` entity has the following fields / attributes:
     -  ``Full Name``
