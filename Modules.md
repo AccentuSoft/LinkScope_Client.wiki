@@ -25,7 +25,9 @@ Entities are defined in XML Files. The template used follows the format below:
     </Name_Of_Entities_Group>
 
 The value of 'default' is the default value for the corresponding field.
+
 The value of 'primary' is either 'True' or 'False', and indicates if that field is the primary field or not. Entities must have only one primary field.
+
 The value for 'check' is the type of validation to be performed on the field's value. Acceptable values for 'check' are:
 
     Email
@@ -46,6 +48,7 @@ The value for 'check' is the type of validation to be performed on the field's v
     ISINID
     SIC/NAICS
 
+Most of these are self-explanatory. We suggest you use 'String', which verifies that the field is not empty, unless you have a good reason to want to restrict users further.
 
 Note that you may re-define existing Entities (found in the XML Files under the 'Core' folder), or create new XML files in Modules to define custom Entities used by that Module.
 
