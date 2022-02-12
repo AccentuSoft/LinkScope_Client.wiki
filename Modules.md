@@ -41,21 +41,37 @@ The value for 'check' is the type of validation to be performed on the field's v
 
 `
 Email
+
 Phonenumber
+
 String
+
 URL
+
 Domain
+
 Float
+
 WordString
+
 Numbers
+
 IPv4
+
 IPv6
+
 MAC
+
 ASN
+
 CUSIP
+
 EIN
+
 LEIID
+
 ISINID
+
 SIC/NAICS
 `
 
