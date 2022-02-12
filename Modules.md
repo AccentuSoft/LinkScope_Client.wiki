@@ -18,9 +18,7 @@ Entities are defined in XML Files. The template used follows the format below:
             <Attributes>
 
                 <Attribute default="Default value for PrimaryField attribute" check="String" primary="True">Primary Field</Attribute>
-                
                 <Attribute default="Default value for Field 1 attribute" check="String" primary="False">Field 1</Attribute>
-
                 <Attribute default="Default value for Field 2 attribute" check="String" primary="False">Field 2</Attribute
 
             </Attributes>
