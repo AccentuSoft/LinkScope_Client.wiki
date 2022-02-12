@@ -41,36 +41,21 @@ The value for 'check' is the type of validation to be performed on the field's v
 
     Email
     Phonenumber
-
-String
-
-URL
-
-Domain
-
-Float
-
-WordString
-
-Numbers
-
-IPv4
-
-IPv6
-
-MAC
-
-ASN
-
-CUSIP
-
-EIN
-
-LEIID
-
-ISINID
-
-SIC/NAICS
+    String
+    URL
+    Domain
+    Float
+    WordString
+    Numbers
+    IPv4
+    IPv6
+    MAC
+    ASN
+    CUSIP
+    EIN
+    LEIID
+    ISINID
+    SIC/NAICS
 
 
 Note that you may re-define existing Entities (found in the XML Files under the 'Core' folder), or create new XML files in Modules to define custom Entities used by that Module.
