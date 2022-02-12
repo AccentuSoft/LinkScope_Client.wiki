@@ -17,7 +17,11 @@ Entities are defined in XML Files. The template used follows the format below:
 
             <Attributes>
 
-                Primary Field,Field 1,Field 2
+                <Attribute default="Default value for PrimaryField attribute" check="String" primary="True">Primary Field</Attribute>
+                
+                <Attribute default="Default value for Field 1 attribute" check="String" primary="False">Field 1</Attribute>
+
+                <Attribute default="Default value for Field 2 attribute" check="String" primary="False">Field 2</Attribute
 
             </Attributes>
 
@@ -31,7 +35,31 @@ Entities are defined in XML Files. The template used follows the format below:
 
     </Name_Of_Entities_Group>
 
-You can either re-define existing Entities (found in the XML Files under the 'Core' folder), or create new XML files in Modules to define custom Entities used by that Module.
+The value of 'default' is the default value for the corresponding field.
+The value of 'primary' is either 'True' or 'False', and indicates if that field is the primary field or not. Entities must have only one primary field.
+The value for 'check' is the type of validation to be performed on the field's value. Acceptable values for 'check' are:
+
+`
+Email
+Phonenumber
+String
+URL
+Domain
+Float
+WordString
+Numbers
+IPv4
+IPv6
+MAC
+ASN
+CUSIP
+EIN
+LEIID
+ISINID
+SIC/NAICS
+`
+
+Note that you may re-define existing Entities (found in the XML Files under the 'Core' folder), or create new XML files in Modules to define custom Entities used by that Module.
 
 ##### WARNING: DO NOT CHANGE AN ENTITY AFTER USING IT IN A PROJECT. DEFINE A NEW ONE INSTEAD.
 
