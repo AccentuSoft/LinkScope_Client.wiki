@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Entities (also called 'nodes' or 'items') are discrete pieces of information that have a set of attributes that describe them. Entities can be a person, an organization, a geographic location, or something completely custom, defined by the user.
 
 Entities are displayed as small icons on the canvas panels, sometimes linked together in a parent / child relationship. Such relationships show which pieces of information are derived from others.
